@@ -1019,7 +1019,7 @@ class MainSessionWindow(QMainWindow):
             name.setStyleSheet(_normal_text_stylesheet(self.scale))
             layout.addWidget(name, row_num, 1)
             
-            _points = QLabel(f"{player['points']:.0f}")
+            _points = QLabel(f"{player['points']:.1f}")
             _points.setStyleSheet(_normal_text_stylesheet(self.scale))
             layout.addWidget(_points, row_num, 2)
 
